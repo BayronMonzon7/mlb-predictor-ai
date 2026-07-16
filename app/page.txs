@@ -1,0 +1,9 @@
+// Crea o sobreescribe app/page.tsx con esto:
+export default function Home() {
+  return (
+    <div style={{ padding: '20px', color: 'white', backgroundColor: '#000' }}>
+      <h1>MLB Predictor AI</h1>
+      <a href="/juegos" style={{ color: 'blue' }}>Ir a Juegos</a>
+    </div>
+  );
+}
